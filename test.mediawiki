@@ -1,0 +1,15 @@
+== TEST ==
+
+{|
+!TEST1
+!TEST2
+|-
+|
+a<br />
+b<br />
+c<br />
+d
+|
+<code>here</code><br />
+<code>there</code>
+|}
